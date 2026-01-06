@@ -1,0 +1,1 @@
+# 72.Python-program-to-display-the-sum-of-a-numbers-using-a-list
